@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="David Bolger">
+	<meta name="keywords" content="HTML,CSS,Styling,Links,Beginner guide">
+	<meta name="description" content="A beginners guide to getting started HTML and CSS webdesign.">
+	<link rel="stylesheet" type="text/css" href="css page/style.css">
+	<title></title>
+</head>
+<body style="background-color: grey;">
+	<!--Section 1  -->
+	<div class="header" id="top">
+		<div class="logo">
+
+			<img src="photos/mixed.png" alt="logo">
+
+		</div>
+
+		<div class="header-content">
+
+			<h1>HTML & CSS GUIDE</h1>
+
+			<p>A beginners guide to getting started</p>
+
+			<nav>
+				<a href="#html">HTML</a>
+				<a href="#css">CSS</a>
+				<a href="#examples">Examples</a>
+			</nav>
+
+		</div>
+	</div>
+<!-- Section 2 -->
+	<div class="three">
+
+		<div class="left">
+
+			<div class="html" id="html">
+				<h2>What is HTML?</h2>
+				<img src="photos/html.png" id="cphoto">
+				<p class="para">HTML stands for "hypertext markup language". It is used to write what is generally referred to as the skeleton of a website, such as
+				the title, <br>paragraphs and how many areas are within the webpage.</p><br>
+				<p class="para">There are many types of tags such as "h1" for heading, "p" for a paragraph and "a" for a link. <br><br> These tags are framed as an opening tag &lt;h1&gt; and a closing tag &lt;/h1&gt;</p><br>
+				<h3 class="para">This is the basic layout of a html page:</h3><br>
+				<img src="photos/htmlex.png" class="para">
+			</div>
+
+			<div class="CSS" id="css">
+				<h2> What is CSS?</h2>
+				<img src="photos/css.png" id="hphoto">
+				<p class="para">CSS stand for "Cascading Style Sheet". It is used to write the deisng side of the webpage, it can move elements, resize and change the colour of certain HTML tags </p><br>
+				<p class="para">You can focus a HTML tag by using its name such as H1 or Div and then using the "{}" brackets to start the CSS. You can also create classes and ids within HTML <br> and then calling them in CSS with "#" for id and "." for classes respectively.</p><br>
+				<h3 class="para">Here is an example of CSS coding:</h3><br>
+				<img src="photos/cssex.png" class="para"><br><br>
+				<p class="para">Above is an example of external CSS in another page, there is two other types of CSS, in-line where the CSS is wrote in the opening tag of the HTML and in-head CSS where it is wrote before the opening body tag insdie style tags</p>
+			</div>
+
+		</div>
+			
+			<div class="quick">
+				<h2>Quicklinks</h2>
+				<a href="https://www.w3schools.com/" target="_blank">W3schools</a>
+				<a href="https://developer.mozilla.org/en-US/docs/MDN/index.html" target="_blank">MDN Webdocs</a>
+				<a href="https://www.w3schools.com/html/" target="_blank">Tutorial</a>
+				<a href="https://www.sublimetext.com/" target="_blank">Sublime Text</a>
+				<a href="">Link to FTP upload</a>
+			</div>
+
+	</div>
+
+<!-- Section 3 -->
+	
+
+<div style="background-color: white; color: #003963; margin: 30px 25px;" id="examples">
+    <h2>HTML</h2><br>
+    <p>Below are some examples of different HTML tags and their uses</p><br>
+    
+    <p>Section groups content into a single section on a webpage.</p>
+    <img src="photos/section.png"><br>
+
+    <p>Div tags similiar to sections group content together without keeping them in a fixed position.</p>
+    <img src="photos/div.png"><br>
+
+    <p>Heading tags are used to create titles of pages and paragraphs depending on size from h1 through to h6</p>
+    <img src="photos/heading.png"><br>
+
+    <p>The p tag denotes a paragraph or body of writing</p>
+    <img src="photos/para.png"><br>
+
+    <p>Formatting tags define whether words have special characteristics such as italic, bold, and highlighted.</p>
+    <img src="photos/format.png"><br>
+
+    <p>List tags create a formatted list which can be either numbered or bullet points.</p>
+    <img src="photos/list.png"><br>
+
+    <p>Table creates a box with rows and columns to input data</p>
+    <img src="photos/table.png"><br>
+
+    <p>Below is an example of an img tag with 4 attributes.</p>
+    <img src="photos/image.png"><br>
+
+    <p>A hyperlink defines a link to another page, it can have attributes such as target=_blank which opens a new window with the webpage</p>
+    <img src="photos/link.png"><br>
+
+    <form>
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name">
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+
+    <input type="submit" value="Submit">
+	</form>
+
+	<table>
+	    <caption>Table 1</caption>
+	    <thead>
+	        <tr>
+	            <th>Header 1</th>
+	            <th>Header 2</th>
+	            <th>Header 3</th>
+	            <th>Header 4</th>
+	        </tr>
+	    </thead>
+	    <tbody>
+	        <tr>
+	            <td>1</td>
+	            <td>1</td>
+	            <td>1</td>
+	            <td>1</td>
+	        </tr>
+	        <tr>
+	            <td>1</td>
+	            <td>1</td>
+	            <td>1</td>
+	            <td>1</td>
+	        </tr>
+	        <tr>
+	            <td>1</td>
+	            <td>1</td>
+	            <td>1</td>
+	            <td>1</td>
+	        </tr>
+	        <tr>
+	            <td>1</td>
+	            <td>1</td>
+	            <td>1</td>
+	            <td>1</td>
+	        </tr>
+	    </tbody>
+	</table><br>
+
+	<p>Below are examples of special character entities</p>
+	<p> Copyright &#xA9;  Euro &#x20AC;  Degree &#xB0;  Trademark &#x2122;</p>
+	<img src="photos/spec.png">
+
+</div>
+
+<div style="background-color: white;  color:#003963; margin: 30px 25px;" >
+    <h2>CSS</h2>
+    <p>Below are some examples of CSS</p><br>
+
+    <p>Selecting an element with CSS connects to all HTML with that tag e.g. using p selects all the p tags on a page</p>
+    <img src="photos/p.png"><br>
+
+    <p>The class selector is used when a HTML tag has been given a class just to target the tags with that class</p>
+    <img src="photos/class.png"> <img src="photos/clas.png"><br>
+
+    <p>ID is similiar but can only be used on one tag</p>
+    <img src="photos/i.png"> <img src="photos/id.png"><br>
+
+    <p>Here is an example of CSS with color, text and background attributes</p>
+    <img src="photos/text.png"><br>
+
+    <p>Below is an example of CSS with border, float and position attributes</p>
+    <img src="photos/box.png"><br>
+
+    <p>Here is an example of list styling</p>
+    <img src="photos/lis.png"><br>
+
+    <p>Here is two examples of measurement units: vw/viewport width and %/perentage of screen</p>
+    <img src="photos/me.png">
+
+    <p>Here is the CSS for Hyperlink states</p>
+    <img src="photos/links.png">
+
+
+</div>
+
+
+<!-- scroll button -->
+
+	<a href="#top" class="top">↑</a>
+
+<!-- footer -->
+	<footer id="foot"><p>CIFET &#xA9; copyright David Bolger 2026</p></footer>
+
+
+</body>
+</html>

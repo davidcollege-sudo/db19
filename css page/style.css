@@ -1,0 +1,162 @@
+/*Section 1*/
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.header{
+	background-color: #003963;
+	height: 150px;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	color: white;
+	flex-direction: row;
+}
+
+.logo{
+	margin-left:35px;
+	width: 200px;
+	flex-shrink: 0;
+}
+
+.logo img{
+	width: 100px;
+	height: auto;
+	display: block;
+}
+.header-content{
+	flex: 1;
+	text-align: center;
+	height: 100%;
+	position: relative;
+}
+
+.header-content h1{
+	font-size: 40px;
+	margin-top: 15px;
+}
+
+.header-content p{
+	font-size: 20px;
+	font-style: italic;
+}
+
+nav{
+	position: absolute;
+	bottom: 15px;
+	right: 30px;
+}
+
+nav a{
+	color: white;
+	text-decoration: none;
+	font-size: 20px;
+	font-weight: bold;
+	margin-left: 50px;
+}
+
+nav a:hover{
+	color: lightblue;
+}
+/*End of section 1*/
+
+/*Section 2*/
+
+
+.three {
+    display: flex;
+    gap: 20px;
+    margin: 30px 25px;
+}
+
+.left {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.html {
+    background-color: white;
+
+    padding: 25px 35px;
+    color: #003963;
+}
+
+.CSS {
+    background-color: white;
+
+    padding: 25px 35px;
+    color: #003963;
+}
+
+.quick {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    color: #003963;
+}
+
+.quick h2 {
+    font-size: 32px;
+}
+
+.quick a {
+    display: block;
+    color: #003963;
+    font-size: 22px;
+    margin-top: 25px;
+}    
+
+#cphoto{
+	height: 100px;
+	width: 100px;
+	position: relative;
+	left: 1180px;
+}
+
+#hphoto{
+	height: 100px;
+	width: 100px;
+	position: relative;
+	left: 1180px;
+}	
+
+.para{
+	position: relative;
+	bottom: 100px;
+}
+
+
+/*End of section2*/
+
+/*scroll button*/
+.top {
+	position: fixed; 
+	bottom: 30px; 
+	right: 30px; 
+	width: 70px; 
+	height: 70px; 
+	background-color: #003963; 
+	color: white; 
+	border-radius: 50%; 
+	display: flex; 
+	justify-content: center; 
+	align-items: center; 
+	font-size: 45px; 
+	text-decoration: none;
+}
+/*footer*/
+
+#foot{
+	background-color: #003963;
+	height: 100px;
+	padding: 1rem;
+    text-align: center;
+    font-size: 30px;
+}
+
+
+
